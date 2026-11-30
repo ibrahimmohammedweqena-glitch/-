@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101a2d">
+    <meta name="description"
+        content="قوة النيل، صالة ألعاب رياضية متكاملة في قنا. تمارين متنوعة، مدربون محترفون، وبرامج اشتراك تناسب أهدافك.">
+
+    <title>قوة النيل | صالة ألعاب رياضية في قنا</title>
+
+    <!-- الخطوط والأيقونات والتنسيقات -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- شريط التنقل -->
+    <header class="navbar">
+        <div class="container">
+            <a class="logo" href="#home" aria-label="قوة النيل - الرئيسية">
+                <i class="fa-solid fa-dumbbell" aria-hidden="true"></i>
+                <span>قوة النيل</span>
+            </a>
+
+            <nav class="nav-links" aria-label="التنقل الرئيسي">
+                <a href="#home" class="active">الرئيسية</a>
+                <a href="#about">من نحن</a>
+                <a href="#services">الخدمات</a>
+                <a href="#trainers">المدربين</a>
+                <a href="#gallery">المعرض</a>
+                <a href="#pricing">الأسعار</a>
+                <a href="#faq">الأسئلة الشائعة</a>
+                <a href="#contact">تواصل معنا</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#account" class="btn-account">حسابي</a>
+                <a href="#pricing" class="btn-primary">اشترك الآن</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- الواجهة الرئيسية -->
+        <section id="home" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1>ابدأ رحلة لياقتك اليوم مع قوة النيل!</h1>
+                <p>أفضل صالة ألعاب رياضية في قنا لتجهيز جسمك وبناء قوتك الكامنة.</p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="btn-primary">انضم إلينا اليوم</a>
+                    <a href="#services" class="btn-secondary">اعرف المزيد</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- نبذة عن قوة النيل -->
+        <section id="about" class="about section-pad">
+            <div class="container about-content">
+                <span class="eyebrow">من نحن</span>
+                <h2>مساحة تساعدك على الوصول لهدفك</h2>
+                <p>قوة النيل صالة رياضية متكاملة في قنا، تجمع بين الأجهزة الحديثة والمدربين المتخصصين والبرامج المناسبة
+                    لمختلف المستويات، لتبدأ رحلتك الرياضية بثقة وتحافظ على تقدمك.</p>
+            </div>
+        </section>
+
+        <!-- عروض ولقطات مميزة مع أزرار تنقل -->
+        <section id="offers" class="offers section-pad" aria-label="العروض واللقطات المميزة">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">ابدأ اليوم</span>
+                    <h2>عروض ولقطات مميزة</h2>
+                </div>
+                <div class="offer-slider" aria-live="polite">
+                    <article class="offer-slide active">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85"
+                            alt="أجهزة ومساحة التدريب في الصالة" loading="lazy">
+                        <div class="offer-caption">
+                            <h3>مساحة تدريب متكاملة</h3>
+                            <p>أجهزة متنوعة ومساحات مريحة لتتمرن بالطريقة التي تناسبك.</p>
+                        </div>
+                    </article>
+                    <article class="offer-slide" hidden>
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1200&q=85"
+                            alt="حصة لياقة ونشاط بدني" loading="lazy">
+                        <div class="offer-caption">
+                            <h3>حصص مليئة بالطاقة</h3>
+                            <p>انضم إلى حصص جماعية تحفزك على الاستمرار والتقدم.</p>
+                        </div>
+                    </article>
+                    <article class="offer-slide" hidden>
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1200&q=85"
+                            alt="مدرب يساعد متدربًا على أداء التمرين" loading="lazy">
+                        <div class="offer-caption">
+                            <h3>تدريب بإشراف متخصص</h3>
+                            <p>احصل على الدعم والإرشاد المناسبين لتحقيق أهدافك.</p>
+                        </div>
+                    </article>
+                </div>
+                <div class="slider-controls">
+                    <button type="button" class="slider-button" id="previous-slide" aria-label="الشريحة السابقة"><i
+                            class="fa-solid fa-arrow-right" aria-hidden="true"></i> السابق</button>
+                    <span class="slide-counter" aria-live="polite">١ / ٣</span>
+                    <button type="button" class="slider-button" id="next-slide" aria-label="الشريحة التالية">التالي <i
+                            class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- الخدمات تُنشأ ديناميكيًا من مصفوفة JavaScript -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2>أقسام التمرين والخدمات</h2>
+                <div class="services-grid" id="services-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- معرض الصور -->
+        <section id="gallery" class="gallery section-pad">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">اكتشف أجواءنا</span>
+                    <h2>مساحتك لتحقيق الأفضل</h2>
+                    <p>كل ما تحتاجه لتبدأ رحلتك وتواصل التقدم، في مكان واحد.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="gallery-item gallery-item-large">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85"
+                            alt="أجهزة ومساحة واسعة داخل صالة قوة النيل" loading="lazy">
+                        <figcaption>
+                            <strong>مساحة تدريب متكاملة</strong>
+                            <span>أجهزة متنوعة ومساحات مريحة</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=85"
+                            alt="تمرين بالأوزان الحرة" loading="lazy">
+                        <figcaption>
+                            <strong>قوة وتركيز</strong>
+                            <span>تدرب على إيقاعك</span>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=85"
+                            alt="تمرين لياقة ونشاط بدني" loading="lazy">
+                        <figcaption>
+                            <strong>طاقة كل يوم</strong>
+                            <span>خطوة جديدة نحو هدفك</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- الأسعار والاشتراكات -->
+        <section id="pricing" class="pricing">
+            <div class="container">
+                <h2>أسعار الاشتراكات</h2>
+                <p class="section-subtitle">اختر الخطة المناسبة لأهدافك وابدأ رحلتك اليوم.</p>
+
+                <div class="pricing-grid">
+                    <article class="pricing-card">
+                        <h3>البرونزي</h3>
+                        <div class="price">٤٠٠ ج.م / شهر</div>
+                        <ul>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> وصول إلى الجيم</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> ساونا</li>
+                            <li><i class="fa-solid fa-xmark" aria-hidden="true"></i> خطط التغذية المخصصة</li>
+                            <li><i class="fa-solid fa-xmark" aria-hidden="true"></i> جلسات تدريب شخصية</li>
+                        </ul>
+                        <a href="#" class="btn-pricing">اشتراك</a>
+                    </article>
+
+                    <article class="pricing-card popular">
+                        <span class="badge">الأكثر طلباً</span>
+                        <h3>الفضي</h3>
+                        <div class="price">٤٣٠ ج.م / شهر</div>
+                        <ul>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> وصول إلى الجيم</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> ساونا</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> خطط التغذية المخصصة</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> جلسات تدريب شخصية</li>
+                        </ul>
+                        <a href="#" class="btn-pricing">اشتراك</a>
+                    </article>
+
+                    <article class="pricing-card">
+                        <h3>الذهبي</h3>
+                        <div class="price">٤٥٠ ج.م / شهر</div>
+                        <ul>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> وصول إلى الجيم</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> ساونا</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> خطط التغذية المخصصة الشاملة</li>
+                            <li><i class="fa-solid fa-check" aria-hidden="true"></i> خطط الشخصية VIP</li>
+                        </ul>
+                        <a href="#" class="btn-pricing">اشتراك</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- المدربون -->
+        <section id="trainers" class="trainers">
+            <div class="container">
+                <h2>مدربينا المميزين</h2>
+                <div class="trainers-grid">
+                    <article class="trainer-card">
+                        <img class="trainer-img"
+                            src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80"
+                            alt="المدرب أحمد كمال" loading="lazy">
+                        <h3>أحمد كمال</h3>
+                        <p>مدرب شخصي</p>
+                    </article>
+
+                    <article class="trainer-card">
+                        <img class="trainer-img"
+                            src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80"
+                            alt="المدربة سارة علي" loading="lazy">
+                        <h3>سارة علي</h3>
+                        <p>مدربة يوغا</p>
+                    </article>
+
+                    <article class="trainer-card">
+                        <img class="trainer-img"
+                            src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80"
+                            alt="المدرب أحمد كلي" loading="lazy"
+                            onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=700&q=80';">
+                        <h3>أحمد كلي</h3>
+                        <p>مدرب لياقة بدنية</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- الأسئلة الشائعة -->
+        <section id="faq" class="faq">
+            <div class="container">
+                <h2>الأسئلة الشائعة</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-1">
+                            <span>هل لديكم تدريب شخصي؟</span>
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-1" role="region">
+                            <p>نعم، يتوفر لدينا مدربون شخصيون محترفون لمساعدتك في تحقيق أهدافك البدنية بكفاءة عالية.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false" aria-controls="faq-answer-2">
+                            <span>ما هي ساعات العمل؟</span>
+                            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-answer-2" role="region">
+                            <p>نحن متاحون طوال أيام الأسبوع من الساعة 6 صباحاً وحتى 12 منتصف الليل.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- نموذج التواصل -->
+    <section id="contact" class="contact section-pad">
+        <div class="container contact-layout">
+            <div class="contact-intro">
+                <span class="eyebrow">نحن هنا لمساعدتك</span>
+                <h2>تواصل معنا</h2>
+                <p>أرسل سؤالك أو استفسارك وسنكون سعداء بمساعدتك.</p>
+                <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> قنا، مصر</p>
+                <p><i class="fa-solid fa-phone" aria-hidden="true"></i> 01234567890</p>
+            </div>
+            <form id="contact-form" class="contact-form" novalidate>
+                <div class="form-field">
+                    <label for="contact-name">الاسم</label>
+                    <input type="text" id="contact-name" name="name" autocomplete="name" required>
+                    <small class="field-error" id="name-error"></small>
+                </div>
+                <div class="form-field">
+                    <label for="contact-email">البريد الإلكتروني</label>
+                    <input type="email" id="contact-email" name="email" autocomplete="email" required>
+                    <small class="field-error" id="email-error"></small>
+                </div>
+                <div class="form-field">
+                    <label for="contact-message">الرسالة</label>
+                    <textarea id="contact-message" name="message" rows="5" required></textarea>
+                    <small class="field-error" id="message-error"></small>
+                </div>
+                <button type="submit" class="btn-primary">إرسال الرسالة</button>
+                <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>قوة النيل</h3>
+                <p>صالة ألعاب رياضية متكاملة لخدمة أهالي قنا.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#services">الخدمات</a></li>
+                    <li><a href="#gallery">معرض الصور</a></li>
+                    <li><a href="#pricing">الأسعار</a></li>
+                    <li><a href="#trainers">المدربين</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> قنا، مصر</p>
+                <p><i class="fa-solid fa-phone" aria-hidden="true"></i> 01234567890</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة &copy; 2026 قوة النيل | تصميم وتنفيذ: طالب المشروع</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
